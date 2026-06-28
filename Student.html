@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>student Marks Analysis</title>
+<script
+src="https://cdn.jsdelivr.net/npm/chart
+.js"></script>
+</head>
+<body>
+<h2> Student Marks Analysis</h2>
+<input type="number" id="tamil"
+placeholder="Tamil Marks"><br><br>
+<input type="number" id="english"
+placeholder="English Marks"><br><br>
+<input type="number" id="maths"
+placeholder="Maths Marks"><br><br>
+<input type="number" id="science"
+placeholder="Science Marks"><br><br>
+<input type="number" id="Social"
+placeholder="Social Marks"><br><br>
+
+<button
+onclick="ShowChart()">Analysis</button>
+<canvas id="myChart" Width="400"
+height="200"<>/canvas>
+<script>
+function ShowChart(){
+let tamil =
+Number(document.getElementById("tamil").value);
+let english =
+Number(document.getElementById("maths").value);
+let science =
+Number(document.getElementyById("science").value);
+let social =
+Number(document.getElementyById("social").value);
+new
+Chart(document.getElementyById("myChart
+"), {                               
+type: 'bar',
+data: {
+labels: ['Tamil','English','Maths','Science','Social'],
+datasets:  [{
+label:'Marks' ,
+data:  [tamil,english,maths,science,social]
+}]
+}
+});
+}
+</script>
+</body>
+</html>
+    
